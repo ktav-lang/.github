@@ -1,7 +1,7 @@
 >>>>> lang=en
 ## Specification
 
-Current stable: **[Ktav 0.8.0](https://github.com/ktav-lang/spec/blob/main/versions/0.8/spec.md)**.
+Current stable: **[Ktav 0.9.0](https://github.com/ktav-lang/spec/blob/main/versions/0.9/README.md)**.
 
 The format dog-foods itself: [`versions.ktav`](https://github.com/ktav-lang/spec/blob/main/versions.ktav)
 is the machine-readable index of all versions, written in Ktav.
@@ -23,7 +23,7 @@ All `ktav-lang` repositories are MIT-licensed.
 >>>>> lang=ru
 ## Спецификация
 
-Текущая стабильная версия: **[Ktav 0.8.0](https://github.com/ktav-lang/spec/blob/main/versions/0.8/spec.md)**.
+Текущая стабильная версия: **[Ktav 0.9.0](https://github.com/ktav-lang/spec/blob/main/versions/0.9/README.ru.md)**.
 
 Формат ест собственную еду: [`versions.ktav`](https://github.com/ktav-lang/spec/blob/main/versions.ktav)
 — машиночитаемый индекс всех версий, записанный на Ktav.
@@ -45,7 +45,7 @@ All `ktav-lang` repositories are MIT-licensed.
 >>>>> lang=zh
 ## 规范
 
-当前稳定版本:**[Ktav 0.8.0](https://github.com/ktav-lang/spec/blob/main/versions/0.8/spec.md)**。
+当前稳定版本:**[Ktav 0.9.0](https://github.com/ktav-lang/spec/blob/main/versions/0.9/README.zh.md)**。
 
 此格式自己吃自己的狗粮:[`versions.ktav`](https://github.com/ktav-lang/spec/blob/main/versions.ktav)
 是所有版本的机读索引,正是用 Ktav 写成的。
